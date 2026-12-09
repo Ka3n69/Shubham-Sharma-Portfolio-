@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ka3n69.github.io/Shubham-Sharma-Portfolio-/sitemap.xml
